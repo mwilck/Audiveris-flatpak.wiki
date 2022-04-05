@@ -7,7 +7,7 @@ The branches contain *no Java dependencies* and *no tesseract language files*. B
 
 ## Ready-to-build branches
 
-These branches have been created from the base branches for different Audiveris code bases. They are ready for building. A simple `flatpak-builder` command should create the package for the respective version.
+These branches have been created from the base branches for different Audiveris code bases. They are ready for building: Java dependencies and Tesseract trained data for English, German, French, and Italian have been added. A simple `flatpak-builder` command should create the package for the respective version.
 
  * `b5.2.4`: for building Audiveris 5.2.4
  * `b5.2.5`: for building Audiveris 5.2.5
