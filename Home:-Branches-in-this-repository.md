@@ -1,6 +1,6 @@
 ## Base branches
 
-The branches contain *no Java dependencies* and *no tesseract language files*. Both are required to build the Audiveris flatpak packages. See [https://github.com/mwilck/Audiveris-flatpak/README.md](README.md) for instructions how to bootstrap them.
+The branches contain *no Java dependencies* and *no tesseract language files*. Both are required to build the Audiveris flatpak packages. See [README.md](https://github.com/mwilck/Audiveris-flatpak/README.md) for instructions how to bootstrap them.
 
  * `scripts`: base branch containing just the scripts and templates, for openJDK11 (Audiveris 5.2.4 and `master` branch)
  * `scripts-17`:  base branch containing just the scripts and templates, for openJDK17 (Auer diveris 5.2.5 and `development` branch)
